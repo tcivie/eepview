@@ -23,7 +23,7 @@
     "@tauri-apps/cli": "^2",
     "happy-dom": "20.14.6",
     "typescript": "~7.0.2",
-    "vite": "^8.3.4"
+    "vite": "^8.3.7"
   },
   "license": "MIT",
   "allowScripts": {
