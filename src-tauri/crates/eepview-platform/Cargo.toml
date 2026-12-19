@@ -66,7 +66,7 @@ objc2-web-kit = { version = "0.3.2", default-features = false, features = [
 
 [target.'cfg(windows)'.dependencies]
 webview2-com = "0.39.1"
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
   "Win32_Foundation",
   "Win32_System_Com",
   "Win32_System_DataExchange",
@@ -74,7 +74,7 @@ windows = { version = "0.62.2", features = [
   "Win32_System_Ole",
   "Win32_UI_Input_KeyboardAndMouse",
 ] }
-windows-core = "0.62.2"
+windows-core = "0.101.0"
 
 [target.'cfg(target_os = "linux")'.dependencies]
 # Context menu items from a `GAction` need WebKitGTK 2.18.
